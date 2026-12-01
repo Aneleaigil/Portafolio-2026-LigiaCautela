@@ -7,7 +7,8 @@ export type IconName =
   | "download"
   | "chevron-down"
   | "menu"
-  | "close";
+  | "close"
+  | "arrow-left";
 
 type IconProps = {
   name: IconName;
@@ -30,6 +31,7 @@ const paths: Record<IconName, React.ReactNode> = {
   ),
   download: <path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" />,
   "chevron-down": <path d="m6 9 6 6 6-6" />,
+  "arrow-left": <path d="M19 12H5M12 19l-7-7 7-7" />,
   // Material Design: icono "menu" (tres barras)
   menu: (
     <path

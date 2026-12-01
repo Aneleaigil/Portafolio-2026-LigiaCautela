@@ -18,6 +18,26 @@
   --color-card-pink: #ffd4f7;
   --color-card-dark: #222222;
 
+  /* Colores de páginas de caso (Sello Calidad de la Leña) */
+  --color-heading: #1f2540;
+  --color-body-soft: #3b4262;
+  --color-body-muted: #4a5274;
+  --color-divider-soft: #e5e5e5;
+  --color-surface-muted: #f6f8f8;
+  --color-tint-blue: #e3e4f9;
+  --color-tint-green: #e6f5f1;
+  --color-tint-pink: #f5daf3;
+  --color-tint-orange: #fcebdd;
+  --color-green-strong: #0a6b52;
+  --color-green-dark: #0a4d3c;
+  --color-green-text: #2f4a43;
+  --color-pink-strong: #6b1e66;
+  --color-orange-strong: #a3480b;
+  --color-indigo-strong: #2a2f7a;
+  --color-rust: #9f3316;
+  --color-navy-soft: #b2bef4;
+  --color-chip-dot: #1f9e7a;
+
   /* Tipografía: Futura (títulos, vía Jost como equivalente) y Open Sans */
   --font-title: var(--font-jost), "Futura", "Century Gothic", sans-serif;
   --font-body: var(--font-open-sans), "Open Sans", Arial, sans-serif;
