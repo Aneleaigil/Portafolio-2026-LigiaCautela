@@ -201,23 +201,16 @@ export default function SelloProject() {
               )}
             </div>
             <div className={styles.pantallaMedia}>
-              {fila.media.type === "video" ? (
-                <video
-                  className={styles.video}
-                  src="/videos/sello/registro-login.mp4"
-                  autoPlay
-                  muted
-                  loop
-                  playsInline
-                  controls
-                  aria-label="Video del registro de una persona jurídica"
-                />
-              ) : (
-                <div className={styles.placeholder} style={{ height: fila.media.height }}>
-                  <Icon name="download" size={32} />
-                  <span>{fila.media.label}</span>
-                </div>
-              )}
+              <video
+                className={styles.video}
+                src={fila.media.src}
+                autoPlay
+                muted
+                loop
+                playsInline
+                controls
+                aria-label={`Video: ${fila.title}`}
+              />
             </div>
           </div>
         ))}

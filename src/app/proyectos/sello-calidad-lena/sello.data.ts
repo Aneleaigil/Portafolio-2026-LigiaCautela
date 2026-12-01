@@ -190,7 +190,7 @@ export const caso = {
         tone: "blue" as const,
         title: "Login y registro básico",
         text: "Nueva interfaz para registrarse o recuperar datos antes de postular. El video muestra el registro de una persona jurídica.",
-        media: { type: "video" as const },
+        media: { src: "/videos/sello/registro-login.mp4" },
         reverse: false,
       },
       {
@@ -199,7 +199,7 @@ export const caso = {
         tone: "blue" as const,
         title: "Postulación al programa",
         text: "Un formulario guiado paso a paso, con tips e información clave para que la postulación salga bien a la primera.",
-        media: { type: "placeholder" as const, label: "Video / GIF: proceso de postulación", height: 400 },
+        media: { src: "/videos/sello/postulacion.mp4" },
         reverse: true,
       },
       {
@@ -208,7 +208,7 @@ export const caso = {
         tone: "blue" as const,
         title: "Dashboard de análisis de postulaciones",
         text: "Perfil analista: resumen de centros postulantes por etapa (pendiente de corrección, sello vigente, por renovar, centros nuevos), lista de casos urgentes y un menú de navegación persistente.",
-        media: { type: "placeholder" as const, label: "Video / GIF: dashboard del analista", height: 400 },
+        media: { src: "/videos/sello/dashboard-analista.mp4" },
         reverse: false,
       },
       {
@@ -222,7 +222,7 @@ export const caso = {
           "Visibilidad 360° del historial de fiscalizaciones y datos técnicos para emitir informes de evaluación al instante.",
           "Módulo administrativo que digitaliza pagos y actividades extra, elimina el correo del proceso y permite ajustar volumen y cobertura en tiempo real.",
         ],
-        media: { type: "placeholder" as const, label: "Video: perfil analista de terreno", height: 460 },
+        media: { src: "/videos/sello/perfil-terreno.mp4" },
         reverse: true,
       },
     ],
