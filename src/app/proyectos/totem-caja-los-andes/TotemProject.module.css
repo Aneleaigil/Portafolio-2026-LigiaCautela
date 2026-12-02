@@ -778,3 +778,9 @@
     grid-template-columns: 1fr;
   }
 }
+
+.heroTotem {
+  width: 70%;
+  height: auto;
+  justify-self: center;
+}

@@ -1,7 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
-import hero from "@/assets/images/totem/hero.png";
+import hero from "@/assets/images/totem/hero-70.png";
 import opiniones from "@/assets/images/totem/opiniones.png";
 import maze from "@/assets/images/totem/maze-mapa-calor.png";
 import loginComparacion from "@/assets/images/totem/login-comparacion.png";
@@ -78,7 +78,7 @@ export default function TotemProject() {
               ))}
             </ul>
           </div>
-          <Image src={hero} alt="Tótem de autoservicio de Caja Los Andes" className={styles.contextoImage} sizes="(max-width: 900px) 100vw, 50vw" />
+          <Image src={hero} alt="Tótem de autoservicio de Caja Los Andes" className={styles.heroTotem} sizes="(max-width: 900px) 100vw, 50vw" />
         </div>
       </section>
 
