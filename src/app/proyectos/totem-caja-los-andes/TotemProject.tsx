@@ -5,7 +5,7 @@ import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import hero from "@/assets/images/totem/hero-70.png";
 import opiniones from "@/assets/images/totem/opiniones.png";
 import maze from "@/assets/images/totem/maze-mapa-calor.png";
-import loginComparacion from "@/assets/images/totem/login-comparacion.png";
+import loginComparacion from "@/assets/images/totem/login-comparacion-hd.webp";
 import fotoSofia from "@/assets/images/totem/foto-sofia.png";
 import fotoMaria from "@/assets/images/totem/foto-maria.png";
 import fotoJuan from "@/assets/images/totem/foto-juan.png";
