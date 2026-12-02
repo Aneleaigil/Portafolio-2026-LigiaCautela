@@ -1,7 +1,8 @@
 export const caso = {
   volver: "Volver a Productos digitales",
-  title: "Rediseño del tótem de autoservicio ubicado en sucursales",
+  titleLines: ["Rediseño del tótem de autoservicio", "ubicado en sucursales"],
   meta: [
+    { label: "Consultora", value: "2BRAINS" },
     { label: "Cliente", value: "Caja los Andes" },
     { label: "Año", value: "2022 - 2023" },
   ],

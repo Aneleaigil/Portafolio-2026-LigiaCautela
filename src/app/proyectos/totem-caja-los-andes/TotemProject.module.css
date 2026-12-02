@@ -784,3 +784,7 @@
   height: auto;
   justify-self: center;
 }
+
+.titleLine {
+  display: block;
+}

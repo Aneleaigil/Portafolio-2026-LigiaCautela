@@ -1,6 +1,7 @@
 import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
+import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import hero from "@/assets/images/totem/hero-70.png";
 import opiniones from "@/assets/images/totem/opiniones.png";
 import maze from "@/assets/images/totem/maze-mapa-calor.png";
@@ -49,7 +50,14 @@ export default function TotemProject() {
       </Link>
 
       <header className={styles.header}>
-        <h1 className={styles.title}>{caso.title}</h1>
+        <h1 className={styles.title}>
+          {caso.titleLines.map((line) => (
+            <span key={line} className={styles.titleLine}>
+
+              {line}
+            </span>
+          ))}
+        </h1>
       </header>
 
       <dl className={styles.meta}>
@@ -98,8 +106,7 @@ export default function TotemProject() {
             .filter((img) => img.key === "loginComparacion")
             .map((img) => (
               <div key={img.key} className={styles.journeyItem}>
-                <span className={styles.journeyTitle}>{img.alt}</span>
-                <Image src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
+                <ZoomImage src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
               </div>
             ))}
         </div>
