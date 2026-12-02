@@ -83,23 +83,35 @@ export default function TotemProject() {
       </section>
 
       <section className={styles.section} aria-labelledby="investigacion-titulo">
-        <div className={styles.stack}>
-          <h2 id="investigacion-titulo" className={styles.sectionTitle}>
-            {caso.investigacion.title}
-          </h2>
-          {caso.investigacion.paragraphs.map((p) => (
-            <p key={p.slice(0, 40)} className={styles.body}>
-              {p}
-            </p>
-          ))}
+        <div className={styles.investigacionGrid}>
+          <div className={styles.stack}>
+            <h2 id="investigacion-titulo" className={styles.sectionTitle}>
+              {caso.investigacion.title}
+            </h2>
+            {caso.investigacion.paragraphs.map((p) => (
+              <p key={p.slice(0, 40)} className={styles.body}>
+                {p}
+              </p>
+            ))}
+          </div>
+          {caso.investigacion.imagenes
+            .filter((img) => img.key === "loginComparacion")
+            .map((img) => (
+              <div key={img.key} className={styles.journeyItem}>
+                <span className={styles.journeyTitle}>{img.alt}</span>
+                <Image src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
+              </div>
+            ))}
         </div>
         <div className={styles.journeyGrid}>
-          {caso.investigacion.imagenes.map((img) => (
-            <div key={img.key} className={styles.journeyItem}>
-              <span className={styles.journeyTitle}>{img.alt}</span>
-              <Image src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 33vw" />
-            </div>
-          ))}
+          {caso.investigacion.imagenes
+            .filter((img) => img.key !== "loginComparacion")
+            .map((img) => (
+              <div key={img.key} className={styles.journeyItem}>
+                <span className={styles.journeyTitle}>{img.alt}</span>
+                <Image src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
+              </div>
+            ))}
         </div>
       </section>
 
