@@ -6,14 +6,18 @@ import Icon from "../icon/Icon";
 import styles from "./ZoomImage.module.css";
 
 type ZoomImageProps = {
-  src: StaticImageData;
+  src: StaticImageData | string;
   alt: string;
   className?: string;
   sizes?: string;
+  /** Requeridos cuando src es una ruta de archivo (por ejemplo un SVG en public/) */
+  width?: number;
+  height?: number;
 };
 
 /** Imagen que se muestra en grande al hacer clic. Se cierra con clic fuera, botón o Escape. */
-export default function ZoomImage({ src, alt, className, sizes }: ZoomImageProps) {
+export default function ZoomImage({ src, alt, className, sizes, width, height }: ZoomImageProps) {
+  const fileProps = typeof src === "string" ? { width: width ?? 1, height: height ?? 1, unoptimized: true } : {};
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
@@ -28,7 +32,7 @@ export default function ZoomImage({ src, alt, className, sizes }: ZoomImageProps
   return (
     <>
       <button type="button" className={styles.trigger} onClick={() => setOpen(true)} aria-label={`Ampliar: ${alt}`}>
-        <Image src={src} alt={alt} className={className} sizes={sizes} />
+        <Image src={src} alt={alt} className={className} sizes={sizes} {...fileProps} />
       </button>
 
       {open && (
@@ -36,7 +40,7 @@ export default function ZoomImage({ src, alt, className, sizes }: ZoomImageProps
           <button type="button" className={styles.close} onClick={() => setOpen(false)} aria-label="Cerrar">
             <Icon name="close" size={24} />
           </button>
-          <Image src={src} alt={alt} className={styles.zoomed} sizes="100vw" onClick={(e) => e.stopPropagation()} />
+          <Image src={src} alt={alt} className={styles.zoomed} sizes="100vw" onClick={(e) => e.stopPropagation()} {...fileProps} />
         </div>
       )}
     </>

@@ -5,7 +5,6 @@ import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import hero from "@/assets/images/totem/hero-70.png";
 import opiniones from "@/assets/images/totem/opiniones.png";
 import maze from "@/assets/images/totem/maze-mapa-calor.png";
-import loginComparacion from "@/assets/images/totem/login-comparacion-v36.jpg";
 import fotoSofia from "@/assets/images/totem/foto-sofia.png";
 import fotoMaria from "@/assets/images/totem/foto-maria.png";
 import fotoJuan from "@/assets/images/totem/foto-juan.png";
@@ -22,8 +21,10 @@ import styles from "./TotemProject.module.css";
 const investigacionImages: Record<string, StaticImageData> = {
   opiniones,
   maze,
-  loginComparacion,
 };
+
+/** Flujo de login antiguo y nuevo (SVG vectorial en public/) */
+const loginFlow = "/images/totem/flujo-antiguo-y-nuevo.svg";
 
 const fotos: Record<string, StaticImageData> = {
   sofia: fotoSofia,
@@ -106,7 +107,7 @@ export default function TotemProject() {
             .filter((img) => img.key === "loginComparacion")
             .map((img) => (
               <div key={img.key} className={styles.journeyItem}>
-                <ZoomImage src={investigacionImages[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
+                <ZoomImage src={loginFlow} width={10541} height={7516} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 50vw" />
               </div>
             ))}
         </div>
