@@ -9,12 +9,6 @@ import fotoSofia from "@/assets/images/totem/foto-sofia.png";
 import fotoMaria from "@/assets/images/totem/foto-maria.png";
 import fotoJuan from "@/assets/images/totem/foto-juan.png";
 import fotoJuliana from "@/assets/images/totem/foto-juliana.png";
-import ingresoBienvenida from "@/assets/images/totem/ingreso-bienvenida.png";
-import homeMenu from "@/assets/images/totem/home-menu.png";
-import homeDashboard from "@/assets/images/totem/home-dashboard.png";
-import licenciasLista from "@/assets/images/totem/licencias-lista.png";
-import licenciaDetalle from "@/assets/images/totem/licencia-detalle.png";
-import asignacionCargas from "@/assets/images/totem/asignacion-cargas.png";
 import { caso } from "./totem.data";
 import styles from "./TotemProject.module.css";
 
@@ -33,11 +27,12 @@ const fotos: Record<string, StaticImageData> = {
   juliana: fotoJuliana,
 };
 
-const contribucionImages: Record<string, StaticImageData[]> = {
-  ingreso: [ingresoBienvenida],
-  home: [homeMenu, homeDashboard],
-  licencias: [licenciasLista, licenciaDetalle],
-  asignacion: [asignacionCargas],
+/** Medios de cada rediseño: videos (MP4) y GIF animados en public/ */
+const contribucionMedia: Record<string, { type: "video" | "gif"; src: string }> = {
+  ingreso: { type: "video", src: "/videos/totem/ingreso.mp4" },
+  home: { type: "gif", src: "/images/totem/home.gif" },
+  licencias: { type: "gif", src: "/images/totem/licencias-home.gif" },
+  asignacion: { type: "video", src: "/videos/totem/asignacion.mp4" },
 };
 
 const toneByEtapa = ["blue", "green", "orange", "pink"] as const;
@@ -163,9 +158,21 @@ export default function TotemProject() {
             return (
               <div key={etapa.title} className={`${styles.rolCard} ${styles[`border${capitalize(tone)}`]}`}>
                 <h3 className={styles.rolTitle}>{etapa.title}</h3>
-                {(contribucionImages[etapa.imagen] ?? []).map((img, j) => (
-                  <Image key={j} src={img} alt={etapa.title} className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
-                ))}
+                                {contribucionMedia[etapa.imagen] &&
+                  (contribucionMedia[etapa.imagen].type === "video" ? (
+                    <video
+                      className={styles.cardImage}
+                      src={contribucionMedia[etapa.imagen].src}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      aria-label={etapa.title}
+                    />
+                  ) : (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img className={styles.cardImage} src={contribucionMedia[etapa.imagen].src} alt={etapa.title} />
+                  ))}
                 <ul className={styles.rolList}>
                   {etapa.items.map((item) => (
                     <li key={item} className={styles.rolItem}>
