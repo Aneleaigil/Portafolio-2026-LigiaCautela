@@ -64,7 +64,7 @@ export const projects: Project[] = [
     client: "Cencosud",
     year: "2021 - 2022",
     tone: "gray",
-    href: "/proyectos/tickets-cencosud",
+    href: "/proyectos/gestion-de-casos-cencosud",
     image: cencosudImage,
     imageAlt: "Sistema de gestión de tickets en laptop",
   },

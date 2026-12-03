@@ -7,7 +7,7 @@ const links = [
   { label: "Ir a tótem", href: "/proyectos/totem-caja-los-andes" },
   { label: "Ir a Proyecto Bci", href: "/proyectos/bci" },
   { label: "Ir a Smartfly", href: "/productos-digitales" },
-  { label: "Ir a mis casos", href: "/productos-digitales" },
+  { label: "Ir a mis casos", href: "/proyectos/gestion-de-casos-cencosud" },
 ];
 
 /** Enlaces de navegación entre proyectos, justo encima del footer de contacto. */
