@@ -4,6 +4,7 @@ import sitemap from "@/assets/images/teo/sitemap.png";
 import empresaAsIs from "@/assets/images/teo/empresa-as-is.png";
 import empresaToBe from "@/assets/images/teo/empresa-to-be.png";
 import candidatoRegistro from "@/assets/images/teo/candidato-registro.png";
+import bnePlataforma from "@/assets/images/teo/bne-plataforma.png";
 import { caso } from "./teo.data";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import styles from "./TeoProject.module.css";
@@ -27,16 +28,17 @@ export default function TeoProject() {
       <Image src={hero} alt="Pantallas de la nueva plataforma Trabajos en Obra en teléfono" className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
 
       <section className={styles.problematica} aria-labelledby="problematica-titulo">
-        <h2 id="problematica-titulo" className={styles.sectionTitle}>
-          {caso.problematica.title}
-        </h2>
         <div className={styles.stack}>
+          <h2 id="problematica-titulo" className={styles.sectionTitle}>
+            {caso.problematica.title}
+          </h2>
           {caso.problematica.paragraphs.map((p) => (
             <p key={p.slice(0, 40)} className={styles.body}>
               {p}
             </p>
           ))}
         </div>
+        <Image src={bnePlataforma} alt="Plataforma de ofertas de empleo de bne.cl" className={styles.sideImage} sizes="(max-width: 900px) 100vw, 50vw" />
       </section>
 
       <section className={styles.section} aria-labelledby="objetivos-titulo">
