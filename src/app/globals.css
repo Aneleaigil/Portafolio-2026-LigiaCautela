@@ -37,6 +37,7 @@
   --color-rust: #9f3316;
   --color-navy-soft: #b2bef4;
   --color-chip-dot: #1f9e7a;
+  --color-blush: #fff4f0;
 
   /* Tipografía: Futura (títulos, vía Jost como equivalente) y Open Sans */
   --font-title: var(--font-jost), "Futura", "Century Gothic", sans-serif;
