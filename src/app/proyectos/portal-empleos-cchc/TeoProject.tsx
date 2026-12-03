@@ -5,6 +5,7 @@ import empresaAsIs from "@/assets/images/teo/empresa-as-is.png";
 import empresaToBe from "@/assets/images/teo/empresa-to-be.png";
 import candidatoRegistro from "@/assets/images/teo/candidato-registro.png";
 import { caso } from "./teo.data";
+import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import styles from "./TeoProject.module.css";
 
 export default function TeoProject() {
@@ -129,6 +130,8 @@ export default function TeoProject() {
           </div>
         ))}
       </section>
+
+      <PreFooter />
     </article>
   );
 }

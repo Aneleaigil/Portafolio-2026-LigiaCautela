@@ -1,0 +1,20 @@
+.preFooter {
+  border-top: 1px solid var(--color-divider-soft);
+  padding-top: 32px;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  list-style: none;
+}
+
+.link {
+  font-size: 15px;
+  color: var(--color-navy);
+}
+
+.link:hover {
+  text-decoration: underline;
+}

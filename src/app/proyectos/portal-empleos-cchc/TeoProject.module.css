@@ -57,7 +57,7 @@
 
 .meta {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 24px;
   padding: 24px 0;
   border-top: 1px solid var(--color-divider-soft);

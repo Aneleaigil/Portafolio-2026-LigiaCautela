@@ -3,6 +3,9 @@ export const caso = {
   meta: [
     { label: "Consultora", value: "2BRAINS" },
     { label: "Cliente", value: "CCHC" },
+    { label: "Mi rol", value: "Diseñador UXUI" },
+    { label: "Plataforma", value: "Web / App" },
+    { label: "Herramientas", value: "Figma, Figma Jam," },
     { label: "Año", value: "2023-2024" },
   ],
   problematica: {
