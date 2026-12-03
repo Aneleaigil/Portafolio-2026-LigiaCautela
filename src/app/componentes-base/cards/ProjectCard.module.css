@@ -32,6 +32,10 @@
   background: var(--color-card-gray);
 }
 
+.peach {
+  background: var(--color-card-peach);
+}
+
 .pink {
   background: var(--color-card-pink);
 }

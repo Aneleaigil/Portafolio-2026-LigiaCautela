@@ -2,7 +2,7 @@ import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import styles from "./ProjectCard.module.css";
 
-export type CardTone = "mint" | "lavender" | "gray" | "pink" | "dark";
+export type CardTone = "mint" | "lavender" | "gray" | "pink" | "peach" | "dark";
 
 type ProjectCardProps = {
   title: string;
