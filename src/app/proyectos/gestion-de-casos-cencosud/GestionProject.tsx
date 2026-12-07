@@ -8,11 +8,10 @@ import viajeAntiguo from "@/assets/images/gestion-casos/enfoque-anterior.png";
 import nuevoFlujo from "@/assets/images/gestion-casos/nuevo-flujo.png";
 import arquitectura from "@/assets/images/gestion-casos/arquitectura.png";
 import ilustracionEntrevista from "@/assets/images/gestion-casos/ilustracion-entrevista.png";
-import prototipoMisCasos from "@/assets/images/gestion-casos/prototipo-mis-casos.webp";
 import { caso } from "./gestion.data";
 import styles from "./GestionProject.module.css";
 
-const imagenes: Record<string, StaticImageData> = { hero, cifras, viajeAntiguo, nuevoFlujo, arquitectura, prototipoMisCasos };
+const imagenes: Record<string, StaticImageData> = { hero, cifras, viajeAntiguo, nuevoFlujo, arquitectura };
 
 const p = caso.pasos;
 
@@ -178,7 +177,6 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="prototipar-titulo">
         <Encabezado numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo" />
         <Parrafos items={p.prototipar.parrafos} />
-        <Image src={prototipoMisCasos} alt="Prototipo del dashboard Mis casos del sistema vista operador" className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
       </section>
 
       <section className={styles.section} aria-labelledby="testear-titulo">
