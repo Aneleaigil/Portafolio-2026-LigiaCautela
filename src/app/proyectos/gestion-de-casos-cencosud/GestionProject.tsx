@@ -7,6 +7,9 @@ import cifras from "@/assets/images/gestion-casos/cifras.png";
 import viajeAntiguo from "@/assets/images/gestion-casos/enfoque-anterior.png";
 import nuevoFlujo from "@/assets/images/gestion-casos/nuevo-flujo.png";
 import arquitectura from "@/assets/images/gestion-casos/arquitectura.png";
+import prototipo1 from "@/assets/images/gestion-casos/prototipo-1.png";
+import prototipo2 from "@/assets/images/gestion-casos/prototipo-2.png";
+import prototipo3 from "@/assets/images/gestion-casos/prototipo-3.png";
 import ilustracionEntrevista from "@/assets/images/gestion-casos/ilustracion-entrevista.png";
 import { caso } from "./gestion.data";
 import styles from "./GestionProject.module.css";
@@ -177,6 +180,11 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="prototipar-titulo">
         <Encabezado numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo" />
         <Parrafos items={p.prototipar.parrafos} />
+        <div className={styles.threeCards}>
+          <Image src={prototipo1} alt="Prototipo: dashboard de mis casos" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
+          <Image src={prototipo2} alt="Prototipo: listado de casos" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
+          <Image src={prototipo3} alt="Prototipo: detalle del caso" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
+        </div>
       </section>
 
       <section className={styles.section} aria-labelledby="testear-titulo">
