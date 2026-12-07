@@ -974,3 +974,16 @@
     grid-template-columns: 1fr;
   }
 }
+
+.investigarGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .investigarGrid {
+    grid-template-columns: 1fr;
+  }
+}

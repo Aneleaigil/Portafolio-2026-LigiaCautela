@@ -97,23 +97,23 @@ export default function GestionProject() {
 
       <section className={styles.section} aria-labelledby="investigar-titulo">
         <Encabezado numero={p.investigar.numero} nombre={p.investigar.nombre} titulo={p.investigar.titulo} id="investigar-titulo" />
-        <div className={styles.contextoPaso}>
-          <p className={styles.body}>{p.investigar.intro}</p>
+        <p className={styles.body}>{p.investigar.intro}</p>
+        <div className={styles.investigarGrid}>
+          <div className={styles.stack}>
+            {p.investigar.grupos.map((grupo) => (
+              <div key={grupo.titulo} className={styles.lilacCard}>
+                <h3 className={styles.subTitle}>{grupo.titulo}</h3>
+                <ul className={styles.labelList}>
+                  {grupo.items.map((item) => (
+                    <li key={item.label} className={styles.labelItem}>
+                      <strong>{item.label}:</strong> {item.text}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
           <Image src={ilustracionEntrevista} alt="Ilustración de una entrevista con usuarios" className={styles.sideImage} sizes="(max-width: 900px) 100vw, 50vw" />
-        </div>
-        <div className={styles.twoCards}>
-          {p.investigar.grupos.map((grupo) => (
-            <div key={grupo.titulo} className={styles.lilacCard}>
-              <h3 className={styles.subTitle}>{grupo.titulo}</h3>
-              <ul className={styles.labelList}>
-                {grupo.items.map((item) => (
-                  <li key={item.label} className={styles.labelItem}>
-                    <strong>{item.label}:</strong> {item.text}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ))}
         </div>
         {p.investigar.imagenes.map((img) => (
           <div key={img.key} className={styles.stack}>
