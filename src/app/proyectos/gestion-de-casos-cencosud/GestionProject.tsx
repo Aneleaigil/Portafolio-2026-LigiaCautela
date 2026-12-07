@@ -228,7 +228,7 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="solucion-titulo">
         <Encabezado numero={p.solucion.numero} nombre={p.solucion.nombre} titulo={p.solucion.titulo} id="solucion-titulo" />
         <Parrafos items={p.solucion.parrafos} />
-        <Image src={imagenes[p.solucion.imagen]} alt={p.solucion.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
+        <video className={styles.fullImage} src="/videos/gestion/solucion.mp4" autoPlay muted loop playsInline controls aria-label={p.solucion.imagenAlt} />
       </section>
 
       <PreFooter />
