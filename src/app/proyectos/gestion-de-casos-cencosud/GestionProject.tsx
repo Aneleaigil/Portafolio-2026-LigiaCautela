@@ -4,64 +4,38 @@ import Icon from "../../componentes-base/icon/Icon";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import hero from "@/assets/images/gestion-casos/hero.png";
 import cifras from "@/assets/images/gestion-casos/cifras.png";
-import matriz from "@/assets/images/gestion-casos/matriz-arcoiris.png";
-import hallazgos from "@/assets/images/gestion-casos/hallazgos.png";
-import enfoqueAnterior from "@/assets/images/gestion-casos/enfoque-anterior.png";
+import viajeAntiguo from "@/assets/images/gestion-casos/enfoque-anterior.png";
 import nuevoFlujo from "@/assets/images/gestion-casos/nuevo-flujo.png";
-import priorizacion from "@/assets/images/gestion-casos/priorizacion.png";
 import arquitectura from "@/assets/images/gestion-casos/arquitectura.png";
 import { caso } from "./gestion.data";
 import styles from "./GestionProject.module.css";
 
-const imagenes: Record<string, StaticImageData> = {
-  hero,
-  cifras,
-  matriz,
-  hallazgos,
-  viajeAntiguo: enfoqueAnterior,
-  nuevoFlujo,
-  priorizacion,
-  arquitectura,
-};
+const imagenes: Record<string, StaticImageData> = { hero, cifras, viajeAntiguo, nuevoFlujo, arquitectura };
 
 const p = caso.pasos;
 
-function Step({ numero, nombre, titulo, id, children }: { numero: string; nombre: string; titulo: string; id: string; children: React.ReactNode }) {
+function Encabezado({ numero, nombre, titulo, id }: { numero: string; nombre: string; titulo: string; id: string }) {
   return (
-    <section className={styles.section} aria-labelledby={id}>
-      <div className={styles.stepLabel}>
-        <span className={styles.stepNumber}>{numero}</span>
-        <span>{nombre}</span>
-      </div>
+    <div className={styles.encabezado}>
+      <span className={styles.stepLabel}>
+        {numero} · {nombre}
+      </span>
       <h2 id={id} className={styles.sectionTitle}>
         {titulo}
       </h2>
-      {children}
-    </section>
+    </div>
   );
 }
 
-function Parrafos({ items }: { items: string[] }) {
+function Parrafos({ items, className }: { items: string[]; className?: string }) {
   return (
     <>
       {items.map((t) => (
-        <p key={t.slice(0, 40)} className={styles.body}>
+        <p key={t.slice(0, 40)} className={className ?? styles.body}>
           {t}
         </p>
       ))}
     </>
-  );
-}
-
-function Lista({ items }: { items: { label: string; text: string }[] }) {
-  return (
-    <ul className={styles.labelList}>
-      {items.map((item) => (
-        <li key={item.label} className={styles.labelItem}>
-          <strong>{item.label}:</strong> {item.text}
-        </li>
-      ))}
-    </ul>
   );
 }
 
@@ -74,8 +48,8 @@ export default function GestionProject() {
       </Link>
 
       <ul className={styles.tags}>
-        {caso.tags.map((tag) => (
-          <li key={tag} className={styles.tag}>
+        {caso.tags.map((tag, i) => (
+          <li key={tag} className={`${styles.tag} ${i === 0 ? styles.tagActive : ""}`}>
             {tag}
           </li>
         ))}
@@ -95,117 +69,155 @@ export default function GestionProject() {
         ))}
       </dl>
 
-      <Step numero={p.contexto.numero} nombre={p.contexto.nombre} titulo={p.contexto.titulo} id="contexto-titulo">
-        <Parrafos items={p.contexto.parrafos} />
-      </Step>
+      <section className={styles.contextoPaso} aria-labelledby="contexto-titulo">
+        <div className={styles.stack}>
+          <Encabezado numero={p.contexto.numero} nombre={p.contexto.nombre} titulo={p.contexto.titulo} id="contexto-titulo" />
+          <Parrafos items={p.contexto.parrafos} />
+        </div>
+        <Image src={imagenes[p.contexto.imagen]} alt={p.contexto.imagenAlt} className={styles.sideImage} sizes="(max-width: 900px) 100vw, 50vw" />
+      </section>
 
-      <Step numero={p.empatizar.numero} nombre={p.empatizar.nombre} titulo={p.empatizar.titulo} id="empatizar-titulo">
+      <section className={styles.section} aria-labelledby="empatizar-titulo">
+        <Encabezado numero={p.empatizar.numero} nombre={p.empatizar.nombre} titulo={p.empatizar.titulo} id="empatizar-titulo" />
         <Parrafos items={p.empatizar.parrafos} />
-        <Lista items={p.empatizar.problemas} />
+        <div className={styles.threeCards}>
+          {p.empatizar.problemas.map((item) => (
+            <div key={item.label} className={styles.softCard}>
+              <h3 className={styles.subTitle}>{item.label}</h3>
+              <p className={styles.cardText}>{item.text}</p>
+            </div>
+          ))}
+        </div>
         <Image src={imagenes[p.empatizar.imagen]} alt={p.empatizar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
-      </Step>
+      </section>
 
-      <Step numero={p.investigar.numero} nombre={p.investigar.nombre} titulo={p.investigar.titulo} id="investigar-titulo">
+      <section className={styles.section} aria-labelledby="investigar-titulo">
+        <Encabezado numero={p.investigar.numero} nombre={p.investigar.nombre} titulo={p.investigar.titulo} id="investigar-titulo" />
         <p className={styles.body}>{p.investigar.intro}</p>
         <div className={styles.twoCards}>
           {p.investigar.grupos.map((grupo) => (
-            <div key={grupo.titulo} className={styles.card}>
+            <div key={grupo.titulo} className={styles.lilacCard}>
               <h3 className={styles.subTitle}>{grupo.titulo}</h3>
-              <Lista items={grupo.items} />
-            </div>
-          ))}
-        </div>
-        <div className={styles.stack}>
-          <h3 className={styles.subTitle}>{p.investigar.conclusion.titulo}</h3>
-          <ul className={styles.labelList}>
-            {p.investigar.conclusion.items.map((item) => (
-              <li key={item} className={styles.labelItem}>{item}</li>
-            ))}
-          </ul>
-        </div>
-        <div className={styles.journeyGrid}>
-          {p.investigar.imagenes.map((img) => (
-            <div key={img.key} className={styles.journeyItem}>
-              <span className={styles.journeyTitle}>{img.alt}</span>
-              <Image src={imagenes[img.key]} alt={img.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 33vw" />
-            </div>
-          ))}
-        </div>
-      </Step>
-
-      <Step numero={p.definir.numero} nombre={p.definir.nombre} titulo={p.definir.titulo} id="definir-titulo">
-        <p className={styles.insight}>{p.definir.insight}</p>
-        <Parrafos items={p.definir.parrafos} />
-      </Step>
-
-      <Step numero={p.idear.numero} nombre={p.idear.nombre} titulo={p.idear.titulo} id="idear-titulo">
-        <div className={styles.twoCards}>
-          {p.idear.tarjetas.map((t) => (
-            <div key={t.estado} className={`${styles.card} ${t.tone === "nuevo" ? styles.cardNuevo : ""}`}>
-              <span className={styles.estado}>{t.estado}</span>
-              <h3 className={styles.subTitle}>{t.titulo}</h3>
               <ul className={styles.labelList}>
-                {t.items.map((item) => (
-                  <li key={item} className={styles.labelItem}>{item}</li>
+                {grupo.items.map((item) => (
+                  <li key={item.label} className={styles.labelItem}>
+                    <strong>{item.label}:</strong> {item.text}
+                  </li>
                 ))}
               </ul>
             </div>
           ))}
         </div>
-        <h3 className={styles.subTitle}>{p.idear.tituloViaje}</h3>
+        {p.investigar.imagenes.map((img) => (
+          <div key={img.key} className={styles.stack}>
+            <span className={styles.journeyTitle}>{img.alt}</span>
+            <Image src={imagenes[img.key]} alt={img.alt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
+          </div>
+        ))}
+        <div className={styles.mintBand}>
+          <h3 className={styles.subTitle}>{p.investigar.conclusion.titulo}</h3>
+          <ul className={styles.labelList}>
+            {p.investigar.conclusion.items.map((item) => (
+              <li key={item} className={styles.labelItem}>
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className={styles.section} aria-labelledby="definir-titulo">
+        <Encabezado numero={p.definir.numero} nombre={p.definir.nombre} titulo={p.definir.titulo} id="definir-titulo" />
+        <div className={styles.pinkBand}>
+          <p className={styles.insight}>{p.definir.insight}</p>
+        </div>
+        <Parrafos items={p.definir.parrafos} />
+      </section>
+
+      <section className={styles.section} aria-labelledby="idear-titulo">
+        <Encabezado numero={p.idear.numero} nombre={p.idear.nombre} titulo={p.idear.titulo} id="idear-titulo" />
+        <div className={styles.twoCards}>
+          {p.idear.tarjetas.map((t) => (
+            <div key={t.estado} className={t.tone === "nuevo" ? styles.mintCard : styles.lilacCard}>
+              <span className={styles.estado}>{t.estado}</span>
+              <h3 className={styles.subTitle}>{t.titulo}</h3>
+              <ul className={styles.labelList}>
+                {t.items.map((item) => (
+                  <li key={item} className={styles.labelItem}>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <span className={styles.journeyTitle}>{p.idear.tituloViaje}</span>
         <Image src={imagenes[p.idear.imagen]} alt={p.idear.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
         <div className={styles.threeCards}>
           {p.idear.beneficios.map((b) => (
-            <div key={b.label} className={styles.whiteCard}>
+            <div key={b.label} className={styles.lilacCard}>
               <h3 className={styles.subTitle}>{b.label}</h3>
               <p className={styles.cardText}>{b.text}</p>
             </div>
           ))}
         </div>
         <p className={styles.body}>{p.idear.cierre}</p>
-      </Step>
+      </section>
 
-      <Step numero={p.priorizar.numero} nombre={p.priorizar.nombre} titulo={p.priorizar.titulo} id="priorizar-titulo">
+      <section className={styles.section} aria-labelledby="priorizar-titulo">
+        <Encabezado numero={p.priorizar.numero} nombre={p.priorizar.nombre} titulo={p.priorizar.titulo} id="priorizar-titulo" />
         <Parrafos items={p.priorizar.parrafos} />
         <Image src={imagenes[p.priorizar.imagen]} alt={p.priorizar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
-      </Step>
+      </section>
 
-      <Step numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo">
+      <section className={styles.section} aria-labelledby="prototipar-titulo">
+        <Encabezado numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo" />
         <Parrafos items={p.prototipar.parrafos} />
-        <Image src={imagenes[p.prototipar.imagen]} alt={p.prototipar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
-      </Step>
+      </section>
 
-      <Step numero={p.testear.numero} nombre={p.testear.nombre} titulo={p.testear.titulo} id="testear-titulo">
+      <section className={styles.section} aria-labelledby="testear-titulo">
+        <Encabezado numero={p.testear.numero} nombre={p.testear.nombre} titulo={p.testear.titulo} id="testear-titulo" />
         <Parrafos items={p.testear.parrafos} />
         <div className={styles.twoCards}>
-          <div className={styles.card}>
+          <div className={styles.lilacCard}>
             <h3 className={styles.subTitle}>Metodología</h3>
-            <Lista items={p.testear.metodologia} />
+            <ul className={styles.labelList}>
+              {p.testear.metodologia.map((item) => (
+                <li key={item.label} className={styles.labelItem}>
+                  <strong>{item.label}:</strong> {item.text}
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className={styles.card}>
+          <div className={styles.lilacCard}>
             <h3 className={styles.subTitle}>Resultados</h3>
             <ul className={styles.labelList}>
               {p.testear.resultados.map((item) => (
-                <li key={item} className={styles.labelItem}>{item}</li>
+                <li key={item} className={styles.labelItem}>
+                  {item}
+                </li>
               ))}
             </ul>
           </div>
         </div>
-        <div className={styles.stack}>
+        <div className={styles.mintBand}>
           <h3 className={styles.subTitle}>{p.testear.conclusion.titulo}</h3>
           <ul className={styles.labelList}>
             {p.testear.conclusion.items.map((item) => (
-              <li key={item} className={styles.labelItem}>{item}</li>
+              <li key={item} className={styles.labelItem}>
+                {item}
+              </li>
             ))}
           </ul>
-          <p className={styles.body}>{p.testear.conclusion.cierre}</p>
         </div>
-      </Step>
+        <p className={styles.body}>{p.testear.conclusion.cierre}</p>
+      </section>
 
-      <Step numero={p.solucion.numero} nombre={p.solucion.nombre} titulo={p.solucion.titulo} id="solucion-titulo">
+      <section className={styles.section} aria-labelledby="solucion-titulo">
+        <Encabezado numero={p.solucion.numero} nombre={p.solucion.nombre} titulo={p.solucion.titulo} id="solucion-titulo" />
         <Parrafos items={p.solucion.parrafos} />
         <Image src={imagenes[p.solucion.imagen]} alt={p.solucion.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
-      </Step>
+      </section>
 
       <PreFooter />
     </article>

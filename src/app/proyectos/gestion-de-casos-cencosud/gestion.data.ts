@@ -20,6 +20,8 @@ export const caso = {
       numero: "01",
       nombre: "Contexto",
       titulo: "Alta tasa de reclamos en el post-venta de paris.cl y su marketplace",
+      imagen: "hero",
+      imagenAlt: "Sistema vista operador: dashboard de mis casos",
       parrafos: [
         "El proyecto se origina en la búsqueda de responder más rápido a los clientes finales que compraban y reclamaban por retrasos o problemas con sus compras en el marketplace de Paris. Esto generaba altas tasas de reclamo en el Sernac, mala reputación de la tienda e incumplimiento de los SLA de los ejecutivos en la resolución de casos de postventa.",
         "Lo que inició como un sistema solo para el marketplace se amplió al post-venta de Paris, para mejorar la gestión y el SLA de ambas líneas de negocio. Esta decisión permitió integrar a los stakeholders y usuarios de ambas áreas, sentando las bases para una experiencia de postventa sin precedentes.",
@@ -75,8 +77,6 @@ export const caso = {
       },
       imagenes: [
         { key: "viajeAntiguo", alt: "Viaje antiguo del backoffice para resolver un caso" },
-        { key: "matriz", alt: "Análisis de entrevistas con una matriz arcoíris" },
-        { key: "hallazgos", alt: "Hallazgos y temáticas de las entrevistas" },
       ],
     },
     definir: {
@@ -123,8 +123,8 @@ export const caso = {
       parrafos: [
         "Con base en la investigación se propuso una nueva arquitectura (mapa del sitio). Las funciones del MVP se priorizaron en un taller con los dueños del proyecto, el equipo de desarrollo y el equipo de experiencia.",
       ],
-      imagen: "priorizacion",
-      imagenAlt: "Tablero de priorización de funciones del MVP",
+      imagen: "arquitectura",
+      imagenAlt: "Mapa del sitio con las funciones priorizadas para el MVP",
     },
     prototipar: {
       numero: "07",
@@ -133,8 +133,6 @@ export const caso = {
       parrafos: [
         "El prototipo del nuevo flujo reúne en una pantalla el contexto del caso, las fuentes de información y las acciones de resolución.",
       ],
-      imagen: "hero",
-      imagenAlt: "Sistema vista operador: dashboard de mis casos",
     },
     testear: {
       numero: "08",
@@ -165,8 +163,8 @@ export const caso = {
         "Una arquitectura (mapa del sitio) que reúne los sistemas de postventa en un solo punto de trabajo, con las funciones del MVP priorizadas.",
         "El resultado es un ecosistema de postventa optimizado que centraliza todos los sistemas utilizados, con el MVP priorizado junto al equipo de negocio, desarrollo y experiencia.",
       ],
-      imagen: "arquitectura",
-      imagenAlt: "Mapa del sitio con las funciones priorizadas para el MVP",
+      imagen: "hero",
+      imagenAlt: "Sistema vista operador: pantalla final del dashboard",
     },
   },
 };
