@@ -148,9 +148,9 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="definir-titulo">
         <Encabezado numero={p.definir.numero} nombre={p.definir.nombre} titulo={p.definir.titulo} id="definir-titulo" />
         <div className={styles.pinkBand}>
-          <p className={styles.insight}>{p.definir.insight}</p>
+          <h3 className={styles.subTitle}>{p.definir.insightTitulo}</h3>
+          <p className={styles.body}>{p.definir.insightParrafo}</p>
         </div>
-        <Parrafos items={p.definir.parrafos} />
       </section>
 
       <section className={styles.section} aria-labelledby="idear-titulo">

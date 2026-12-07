@@ -91,10 +91,8 @@ export const caso = {
       numero: "04",
       nombre: "Definir",
       titulo: "Qué debía resolver el sistema",
-      insight: "Proceso engorroso para buscar y validar información, así como fallas en la priorización de casos.",
-      parrafos: [
-        "El problema no era la falta de datos, sino el costo de navegar entre sistemas para llegar a ellos, su mala priorización y la facilidad de acceso a información importante para resolver los casos.",
-      ],
+      insightTitulo: "Insight de partida “Proceso engorroso para buscar y validar información asi como fallas en la priorización de casos”",
+      insightParrafo: "El problema no era la falta de datos, sino el costo de navegar entre sistemas para llegar a ellos, su mala priorización y facilidad de acceso a información importante para resolver los casos.",
     },
     idear: {
       numero: "05",
