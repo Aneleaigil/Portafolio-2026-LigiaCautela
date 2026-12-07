@@ -67,12 +67,20 @@ export const caso = {
           ],
         },
       ],
-      conclusion: {
-        titulo: "Con esta información",
+      hallazgos: {
+        titulo: "Hallazgos principales de entrevistas",
         items: [
-          "Definimos objetivos claros para el proyecto.",
-          "Diseñamos una solución integral que satisfacía las necesidades de ambos grupos.",
-          "Desarrollamos un sistema intuitivo y eficiente que facilitaba el trabajo.",
+          "Pérdida de tiempo por pasar de un sistema a otro para gestionar un caso, así como pérdidas de foco, de información y duplicidad de casos.",
+          "Onboarding complejo y lento a los backoffice por cantidad de plataformas que hay que consultar.",
+          "Se requiere de mayor visibilidad de la información para todos los involucrados en el proceso de gestión de un reclamo.",
+        ],
+      },
+      conclusion: {
+        titulo: "Con esta información se definió",
+        items: [
+          "Se propone un sistema fácil de usar, en donde la curva de aprendizaje de los ejecutivos sea más corta.",
+          "Una plataforma donde se pueda consultar toda la información disponible de un caso en una pantalla.",
+          "Sistema que permite al ejecutivo tener visibilidad de cómo va su gestión y por dónde debe comenzar, al tener priorizados sus casos.",
         ],
       },
       imagenes: [
@@ -85,7 +93,7 @@ export const caso = {
       titulo: "Qué debía resolver el sistema",
       insight: "Proceso engorroso para buscar y validar información, así como fallas en la priorización de casos.",
       parrafos: [
-        "El problema no era la falta de datos, sino el costo de navegar entre sistemas para llegar a ellos, su mala priorización y la dificultad de acceder a información importante para resolver los casos.",
+        "El problema no era la falta de datos, sino el costo de navegar entre sistemas para llegar a ellos, su mala priorización y la facilidad de acceso a información importante para resolver los casos.",
       ],
     },
     idear: {

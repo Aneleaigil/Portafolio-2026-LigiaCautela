@@ -987,3 +987,19 @@
     grid-template-columns: 1fr;
   }
 }
+
+.protoImg {
+  width: auto;
+  height: 300px;
+  max-width: 100%;
+  border: none;
+  border-radius: 0;
+  object-fit: contain;
+  justify-self: center;
+}
+
+@media (max-width: 900px) {
+  .protoImg {
+    height: 200px;
+  }
+}

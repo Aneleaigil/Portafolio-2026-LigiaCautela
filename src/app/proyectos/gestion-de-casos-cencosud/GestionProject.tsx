@@ -121,15 +121,27 @@ export default function GestionProject() {
             <Image src={imagenes[img.key]} alt={img.alt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
           </div>
         ))}
-        <div className={styles.mintBand}>
-          <h3 className={styles.subTitle}>{p.investigar.conclusion.titulo}</h3>
-          <ul className={styles.labelList}>
-            {p.investigar.conclusion.items.map((item) => (
-              <li key={item} className={styles.labelItem}>
-                {item}
-              </li>
-            ))}
-          </ul>
+        <div className={styles.twoCards}>
+          <div className={styles.mintCard}>
+            <h3 className={styles.subTitle}>{p.investigar.hallazgos.titulo}</h3>
+            <ul className={styles.labelList}>
+              {p.investigar.hallazgos.items.map((item) => (
+                <li key={item} className={styles.labelItem}>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className={styles.mintCard}>
+            <h3 className={styles.subTitle}>{p.investigar.conclusion.titulo}</h3>
+            <ul className={styles.labelList}>
+              {p.investigar.conclusion.items.map((item) => (
+                <li key={item} className={styles.labelItem}>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -181,9 +193,9 @@ export default function GestionProject() {
         <Encabezado numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo" />
         <Parrafos items={p.prototipar.parrafos} />
         <div className={styles.threeCards}>
-          <Image src={prototipo1} alt="Prototipo: dashboard de mis casos" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
-          <Image src={prototipo2} alt="Prototipo: listado de casos" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
-          <Image src={prototipo3} alt="Prototipo: detalle del caso" className={styles.cardImage} sizes="(max-width: 900px) 100vw, 33vw" />
+          <Image src={prototipo1} alt="Prototipo: dashboard de mis casos" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
+          <Image src={prototipo2} alt="Prototipo: listado de casos" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
+          <Image src={prototipo3} alt="Prototipo: detalle del caso" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
         </div>
       </section>
 
