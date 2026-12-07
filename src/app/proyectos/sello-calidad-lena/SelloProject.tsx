@@ -8,6 +8,7 @@ import journeyAnalista from "@/assets/images/sello/journey-analista.png";
 import journeyEvaluador from "@/assets/images/sello/journey-evaluador.png";
 import { caso } from "./sello.data";
 import styles from "./SelloProject.module.css";
+import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 
 const journeyImages = [journeyPostulante, journeyAnalista, journeyEvaluador];
 
@@ -229,6 +230,7 @@ export default function SelloProject() {
           ))}
         </div>
       </section>
+          <PreFooter />
     </article>
   );
 }

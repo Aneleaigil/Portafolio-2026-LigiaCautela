@@ -5,6 +5,7 @@ import fakedoorPantallas from "@/assets/images/bci/fakedoor-pantallas.png";
 import canjeParcialImagen from "@/assets/images/bci/canje-parcial.png";
 import { caso } from "./bci.data";
 import styles from "./BciProject.module.css";
+import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 
 type ResultItem = { valor: string; texto: string; destacado?: boolean };
 
@@ -141,6 +142,7 @@ export default function BciProject() {
           <ResultGrid items={caso.resultadosGuerrilla.items} />
         </section>
       </div>
+          <PreFooter />
     </article>
   );
 }

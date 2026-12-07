@@ -11,6 +11,7 @@ import fotoJuan from "@/assets/images/totem/foto-juan.png";
 import fotoJuliana from "@/assets/images/totem/foto-juliana.png";
 import { caso } from "./totem.data";
 import styles from "./TotemProject.module.css";
+import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 
 const investigacionImages: Record<string, StaticImageData> = {
   opiniones,
@@ -191,6 +192,7 @@ export default function TotemProject() {
         <span className={styles.challengeLabel}>EN RESUMEN</span>
         <p className={styles.challengeText}>{caso.contribucion.resumen}</p>
       </section>
+          <PreFooter />
     </article>
   );
 }
