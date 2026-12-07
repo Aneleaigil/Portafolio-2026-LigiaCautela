@@ -866,3 +866,27 @@
     grid-template-columns: 1fr;
   }
 }
+
+.stepLabel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-body-soft);
+}
+
+.stepNumber {
+  font-family: var(--font-title);
+  font-size: 15px;
+  color: var(--color-dot);
+}
+
+.insight {
+  font-family: var(--font-title);
+  font-size: 24px;
+  line-height: 1.4;
+  color: var(--color-navy);
+}
