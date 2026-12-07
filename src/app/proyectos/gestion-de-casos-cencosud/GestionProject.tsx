@@ -2,6 +2,7 @@ import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
+import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import hero from "@/assets/images/gestion-casos/hero.png";
 import cifras from "@/assets/images/gestion-casos/cifras.png";
 import viajeAntiguo from "@/assets/images/gestion-casos/enfoque-anterior.png";
@@ -186,7 +187,7 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="priorizar-titulo">
         <Encabezado numero={p.priorizar.numero} nombre={p.priorizar.nombre} titulo={p.priorizar.titulo} id="priorizar-titulo" />
         <Parrafos items={p.priorizar.parrafos} />
-        <Image src={imagenes[p.priorizar.imagen]} alt={p.priorizar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
+        <ZoomImage src={imagenes[p.priorizar.imagen]} alt={p.priorizar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
       </section>
 
       <section className={styles.section} aria-labelledby="prototipar-titulo">
