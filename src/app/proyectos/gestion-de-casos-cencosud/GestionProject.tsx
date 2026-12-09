@@ -94,7 +94,6 @@ export default function GestionProject() {
             </div>
           ))}
         </div>
-        <Image src={imagenes[p.empatizar.imagen]} alt={p.empatizar.imagenAlt} className={styles.fullImage} sizes="(max-width: 900px) 100vw, 1200px" />
       </section>
 
       <section className={styles.section} aria-labelledby="investigar-titulo">
