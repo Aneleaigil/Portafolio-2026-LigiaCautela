@@ -3,6 +3,7 @@ import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
+import PrototipoCarrusel from "./PrototipoCarrusel";
 import hero from "@/assets/images/gestion-casos/hero.png";
 import cifras from "@/assets/images/gestion-casos/cifras.png";
 import viajeAntiguo from "@/assets/images/gestion-casos/enfoque-anterior.png";
@@ -193,11 +194,13 @@ export default function GestionProject() {
       <section className={styles.section} aria-labelledby="prototipar-titulo">
         <Encabezado numero={p.prototipar.numero} nombre={p.prototipar.nombre} titulo={p.prototipar.titulo} id="prototipar-titulo" />
         <Parrafos items={p.prototipar.parrafos} />
-        <div className={styles.threeCards}>
-          <Image src={prototipo1} alt="Prototipo: dashboard de mis casos" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
-          <Image src={prototipo2} alt="Prototipo: listado de casos" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
-          <Image src={prototipo3} alt="Prototipo: detalle del caso" className={styles.protoImg} sizes="(max-width: 900px) 100vw, 33vw" />
-        </div>
+        <PrototipoCarrusel
+          items={[
+            { src: prototipo1, alt: "Prototipo: dashboard de mis casos" },
+            { src: prototipo2, alt: "Prototipo: listado de casos" },
+            { src: prototipo3, alt: "Prototipo: detalle del caso" },
+          ]}
+        />
       </section>
 
       <section className={styles.section} aria-labelledby="testear-titulo">
