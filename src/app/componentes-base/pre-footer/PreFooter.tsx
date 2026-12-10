@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import styles from "./PreFooter.module.css";
 
 const links = [
@@ -10,12 +13,15 @@ const links = [
   { label: "Ir a mis casos", href: "/proyectos/gestion-de-casos-cencosud" },
 ];
 
-/** Enlaces de navegación entre proyectos, justo encima del footer de contacto. */
+/** Enlaces de navegación entre proyectos, justo encima del footer de contacto. No muestra el enlace de la vista actual. */
 export default function PreFooter() {
+  const pathname = usePathname();
+  const visibleLinks = links.filter((link) => link.href !== pathname);
+
   return (
     <nav className={styles.preFooter} aria-label="Navegación entre proyectos">
       <ul className={styles.list}>
-        {links.map((link) => (
+        {visibleLinks.map((link) => (
           <li key={link.label}>
             <Link className={styles.link} href={link.href}>
               {link.label}
