@@ -4,15 +4,17 @@ import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
 import perfilNotebook from "@/assets/images/sello/perfil-notebook.png";
 import procesoAnterior from "@/assets/images/sello/proceso-anterior.png";
-import viajePostulante from "@/assets/images/sello/viaje-postulante.png";
-import viajeAnalista from "@/assets/images/sello/viaje-analista.png";
-import viajeEvaluador from "@/assets/images/sello/viaje-evaluador.png";
 import { caso } from "./sello.data";
 import styles from "./SelloProject.module.css";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
-const journeyImages = [viajePostulante, viajeAnalista, viajeEvaluador];
+// Viajes en SVG (viewBox del archivo original)
+const journeyImages = [
+  { src: "/images/sello/viaje-postulante.svg", width: 1560, height: 960 },
+  { src: "/images/sello/viaje-analista.svg", width: 1560, height: 980 },
+  { src: "/images/sello/viaje-evaluador.svg", width: 1560, height: 920 },
+];
 
 export default function SelloProject() {
   return (
@@ -143,7 +145,7 @@ export default function SelloProject() {
         <div className={styles.journeyGrid}>
           {caso.journeys.items.map((item, i) => (
             <div key={item.title} className={styles.journeyItem}>
-              <ZoomImage src={journeyImages[i]} alt={item.alt} className={styles.journeyImage} zoomWidth={1000} sizes="(max-width: 900px) 100vw, 33vw" />
+              <ZoomImage src={journeyImages[i].src} width={journeyImages[i].width} height={journeyImages[i].height} alt={item.alt} className={styles.journeyImage} zoomWidth={1000} sizes="(max-width: 900px) 100vw, 33vw" />
             </div>
           ))}
         </div>

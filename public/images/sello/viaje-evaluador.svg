@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 920" width="1560" height="920" role="img" font-family="Helvetica Neue, Arial, sans-serif">
+  <title>Viaje del perfil evaluador en terreno en Sello Calidad de la Leña</title>
+  <desc>Flujo to-be del técnico en terreno: revisa sus evaluaciones asignadas, completa el informe de evaluación inicial del plan de secado por secciones, registra lotes y muestras, recomienda y sube el informe al analista.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9A9A9A"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1560" height="920" fill="#FFFFFF"/>
+
+  <!-- Tag -->
+  <rect x="20" y="8" width="256" height="24" rx="6" fill="#C9BEBE"/>
+  <text x="32" y="25" font-size="12" fill="#1A1A1C">TO-BE EVALUADOR EN TERRENO</text>
+
+  <!-- Lanes -->
+  <rect x="20" y="40" width="1520" height="200" rx="12" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+  <rect x="20" y="280" width="1520" height="180" rx="12" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+  <rect x="20" y="480" width="1520" height="300" rx="12" fill="#FAFAFA" stroke="#E3E3E3" stroke-width="1"/>
+
+  <text x="36" y="62" font-size="13" font-weight="700" fill="#3E3E3E">Asignaciones</text>
+  <text x="1520" y="302" font-size="13" font-weight="700" fill="#3E3E3E" text-anchor="end">Informe de evaluación: plan de secado</text>
+  <text x="1520" y="506" font-size="13" font-weight="700" fill="#3E3E3E" text-anchor="end">Lotes, recomendación y envío</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#A8A8A8" stroke-width="2">
+    <!-- Lane 1 -->
+    <line x1="210" y1="130" x2="248" y2="130" marker-end="url(#arr)"/>
+    <line x1="440" y1="130" x2="468" y2="130" marker-end="url(#arr)"/>
+    <line x1="610" y1="130" x2="678" y2="130" marker-end="url(#arr)"/>
+    <path d="M540,180 L540,230 L700,230 L700,162" marker-end="url(#arr)"/>
+    <!-- A3 to lane 2 first node -->
+    <path d="M765,160 L765,260 L115,260 L115,338" marker-end="url(#arr)"/>
+    <!-- Lane 2 -->
+    <line x1="190" y1="370" x2="220" y2="370" marker-end="url(#arr)"/>
+    <line x1="372" y1="370" x2="402" y2="370" marker-end="url(#arr)"/>
+    <line x1="554" y1="370" x2="584" y2="370" marker-end="url(#arr)"/>
+    <line x1="736" y1="370" x2="766" y2="370" marker-end="url(#arr)"/>
+    <line x1="918" y1="370" x2="948" y2="370" marker-end="url(#arr)"/>
+    <line x1="1100" y1="370" x2="1130" y2="370" marker-end="url(#arr)"/>
+    <line x1="1282" y1="370" x2="1312" y2="370" marker-end="url(#arr)"/>
+    <!-- Lane 2 last to lane 3 first -->
+    <path d="M1389,400 L1389,470 L140,470 L140,598" marker-end="url(#arr)"/>
+    <!-- Lane 3 -->
+    <line x1="240" y1="630" x2="288" y2="630" marker-end="url(#arr)"/>
+    <line x1="480" y1="630" x2="568" y2="630" marker-end="url(#arr)"/>
+    <line x1="730" y1="630" x2="788" y2="630" marker-end="url(#arr)"/>
+    <path d="M650,685 L650,735 L890,735 L890,662" marker-end="url(#arr)"/>
+    <line x1="990" y1="630" x2="1038" y2="630" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- Branch labels -->
+  <text x="645" y="92" font-size="12" text-anchor="middle" fill="#3E3E3E">Nueva o vencida</text>
+  <text x="552" y="222" font-size="12" fill="#3E3E3E">Subsanar</text>
+  <text x="746" y="622" font-size="12" fill="#3E3E3E">Sí</text>
+  <text x="656" y="728" font-size="12" fill="#3E3E3E">No</text>
+
+  <!-- Lane 1 nodes -->
+  <rect x="40" y="100" width="170" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="125" y="125" font-size="12" text-anchor="middle" fill="#3E3E3E">Inicio: CPB y</text>
+  <text x="125" y="143" font-size="12" text-anchor="middle" fill="#3E3E3E">evaluaciones pendientes</text>
+
+  <rect x="250" y="100" width="190" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="345" y="125" font-size="12" text-anchor="middle" fill="#3E3E3E">Mis evaluaciones</text>
+  <text x="345" y="143" font-size="12" text-anchor="middle" fill="#3E3E3E">asignadas por zona</text>
+
+  <polygon points="540,80 610,130 540,180 470,130" fill="#F3EEFF" stroke="#B9A6DC" stroke-width="2"/>
+  <text x="540" y="126" font-size="12" text-anchor="middle" fill="#5B21B6">¿Qué estado</text>
+  <text x="540" y="142" font-size="12" text-anchor="middle" fill="#5B21B6">tiene?</text>
+
+  <rect x="680" y="100" width="170" height="60" rx="4" fill="#F1E6FD" stroke="#7B2FD9" stroke-width="2"/>
+  <text x="765" y="125" font-size="12" text-anchor="middle" fill="#5B21B6">Abre la evaluación</text>
+  <text x="765" y="143" font-size="12" text-anchor="middle" fill="#5B21B6">y completa el informe</text>
+
+  <!-- Lane 2 nodes (8 secciones del informe) -->
+  <rect x="40" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="115" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Forma de</text>
+  <text x="115" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">abastecimiento</text>
+
+  <rect x="222" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="297" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Maquinaria: tipo,</text>
+  <text x="297" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">cantidad y fotos</text>
+
+  <rect x="404" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="479" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Infraestructura y</text>
+  <text x="479" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">medios de secado</text>
+
+  <rect x="586" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="661" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Capacidad de</text>
+  <text x="661" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">almacenamiento</text>
+
+  <rect x="768" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="843" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Condiciones: paredes,</text>
+  <text x="843" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">ventilación y apilado</text>
+
+  <rect x="950" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="1025" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Porcentaje de</text>
+  <text x="1025" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">cumplimiento</text>
+
+  <rect x="1132" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="1207" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Medios de monitoreo</text>
+  <text x="1207" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">de humedad</text>
+
+  <rect x="1314" y="340" width="150" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="1389" y="365" font-size="12" text-anchor="middle" fill="#3E3E3E">Proceso de secado</text>
+  <text x="1389" y="383" font-size="12" text-anchor="middle" fill="#3E3E3E">y transporte</text>
+
+  <!-- Lane 3 nodes -->
+  <rect x="40" y="600" width="200" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="140" y="625" font-size="12" text-anchor="middle" fill="#3E3E3E">Lotes: categoría,</text>
+  <text x="140" y="643" font-size="12" text-anchor="middle" fill="#3E3E3E">volumen y fotos</text>
+
+  <rect x="288" y="600" width="192" height="60" rx="4" fill="#FFC9C2" stroke="#D9948C" stroke-width="2"/>
+  <text x="384" y="625" font-size="12" text-anchor="middle" fill="#3E3E3E">Muestras por criterio:</text>
+  <text x="384" y="643" font-size="12" text-anchor="middle" fill="#3E3E3E">sí cumple o no cumple</text>
+
+  <polygon points="650,575 730,630 650,685 570,630" fill="#F3EEFF" stroke="#B9A6DC" stroke-width="2"/>
+  <text x="650" y="626" font-size="12" text-anchor="middle" fill="#5B21B6">¿Recomienda</text>
+  <text x="650" y="642" font-size="12" text-anchor="middle" fill="#5B21B6">aprobar?</text>
+
+  <rect x="790" y="600" width="200" height="60" rx="4" fill="#F1E6FD" stroke="#7B2FD9" stroke-width="2"/>
+  <text x="890" y="625" font-size="12" text-anchor="middle" fill="#5B21B6">Finaliza el plan y</text>
+  <text x="890" y="643" font-size="12" text-anchor="middle" fill="#5B21B6">sube el informe</text>
+
+  <rect x="1040" y="600" width="200" height="60" rx="4" fill="#B5F5CC" stroke="#5BBF84" stroke-width="2"/>
+  <text x="1140" y="625" font-size="12" text-anchor="middle" fill="#1A1A1C" font-weight="700">Informe enviado</text>
+  <text x="1140" y="643" font-size="12" text-anchor="middle" fill="#1A1A1C">al analista</text>
+
+  <!-- Leyenda -->
+  <text x="40" y="812" font-size="13" font-weight="700" fill="#3E3E3E">Leyenda</text>
+  <rect x="40" y="826" width="28" height="18" rx="3" fill="#FFC9C2" stroke="#D9948C" stroke-width="1.5"/>
+  <text x="78" y="840" font-size="12" fill="#3E3E3E">Pantalla del sistema</text>
+  <rect x="240" y="826" width="28" height="18" rx="3" fill="#F1E6FD" stroke="#7B2FD9" stroke-width="1.5"/>
+  <text x="278" y="840" font-size="12" fill="#3E3E3E">Acción del técnico</text>
+  <polygon points="470,826 484,835 470,844 456,835" fill="#F3EEFF" stroke="#B9A6DC" stroke-width="1.5"/>
+  <text x="500" y="840" font-size="12" fill="#3E3E3E">Decisión</text>
+  <rect x="600" y="826" width="28" height="18" rx="3" fill="#B5F5CC" stroke="#5BBF84" stroke-width="1.5"/>
+  <text x="638" y="840" font-size="12" fill="#3E3E3E">Fin del proceso</text>
+
+  <text x="40" y="880" font-size="12" fill="#3E3E3E">Si el analista pide subsanar, la evaluación vuelve a «Mis evaluaciones asignadas» con estado Subsanar.</text>
+</svg>
