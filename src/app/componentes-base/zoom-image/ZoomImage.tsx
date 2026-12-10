@@ -13,8 +13,8 @@ type ZoomImageProps = {
   /** Requeridos cuando src es una ruta de archivo (por ejemplo un SVG en public/) */
   width?: number;
   height?: number;
-  /** Ancho en px de la imagen ampliada; si se indica, el zoom se recorre con scroll */
-  zoomWidth?: number;
+  /** Ancho de la imagen ampliada (px o %); si se indica, el zoom se recorre con scroll */
+  zoomWidth?: number | string;
 };
 
 /** Imagen que se muestra en grande al hacer clic. Se cierra con clic fuera, botón o Escape. */
@@ -52,7 +52,7 @@ export default function ZoomImage({ src, alt, className, sizes, width, height, z
             src={src}
             alt={alt}
             className={zoomWidth ? styles.zoomedGrande : styles.zoomed}
-            style={zoomWidth ? { width: `${zoomWidth}px` } : undefined}
+            style={zoomWidth ? { width: typeof zoomWidth === "number" ? `${zoomWidth}px` : zoomWidth } : undefined}
             sizes="100vw"
             onClick={(e) => e.stopPropagation()}
             {...fileProps}
