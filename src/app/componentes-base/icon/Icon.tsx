@@ -4,6 +4,7 @@ export type IconName =
   | "home"
   | "mail"
   | "linkedin"
+  | "whatsapp"
   | "download"
   | "chevron-down"
   | "menu"
@@ -27,6 +28,13 @@ const paths: Record<IconName, React.ReactNode> = {
     <>
       <rect x="3" y="3" width="18" height="18" rx="2" fill="currentColor" stroke="none" />
       <path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7" stroke="#ffffff" strokeWidth="2" />
+    </>
+  ),
+  // Contorno de WhatsApp: burbuja de chat con auricular
+  whatsapp: (
+    <>
+      <path d="M3 21l1.5-4.5A9 9 0 1 1 8 19.5L3 21z" />
+      <path d="M9 8.5c0 3 2.5 5.5 5.5 5.5l1-1.3-1.8-1-.8.8c-.9-.4-1.8-1.3-2.2-2.2l.8-.8-1-1.8L9 8.5z" />
     </>
   ),
   download: <path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" />,

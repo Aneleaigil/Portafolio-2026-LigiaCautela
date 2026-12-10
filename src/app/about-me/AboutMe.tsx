@@ -2,7 +2,7 @@ import Image from "next/image";
 import Button from "../componentes-base/button/Button";
 import Icon from "../componentes-base/icon/Icon";
 import profile from "@/assets/images/profile.webp";
-import { EMAIL, LINKEDIN_URL, certifications, education, experience } from "./aboutMe.data";
+import { EMAIL, LINKEDIN_URL, WHATSAPP_URL, certifications, education, experience } from "./aboutMe.data";
 import styles from "./AboutMe.module.css";
 
 export default function AboutMe() {
@@ -47,6 +47,10 @@ export default function AboutMe() {
 
           <div className={styles.actions}>
             <Button href={LINKEDIN_URL}>Hablemos por Linkedin</Button>
+            <Button href={WHATSAPP_URL} variant="outline">
+              <Icon name="whatsapp" size={20} />
+              Escríbeme en Whatsapp
+            </Button>
           </div>
         </div>
 

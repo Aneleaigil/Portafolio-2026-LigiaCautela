@@ -1,5 +1,6 @@
 export const LINKEDIN_URL = "https://www.linkedin.com/in/ligiaelenacautela/";
 export const EMAIL = "ligiaelena11@gmail.com";
+export const WHATSAPP_URL = "https://wa.me/56956921895";
 
 export const experience = [
   {
