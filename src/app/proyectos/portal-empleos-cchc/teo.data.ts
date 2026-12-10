@@ -2,11 +2,11 @@ export const caso = {
   title: "Diseño del nuevo portal trabajos en Obras.cl",
   meta: [
     { label: "Empresa", value: "2BRAINS" },
-    { label: "Cliente", value: "CCHC" },
-    { label: "Mi rol", value: "Diseñador UXUI" },
-    { label: "Plataforma", value: "Web / App" },
-    { label: "Herramientas", value: "Figma, Figma Jam," },
+    { label: "Cliente", value: "cchc" },
     { label: "Año", value: "2023-2024" },
+    { label: "Mi rol", value: "Product designer" },
+    { label: "Plataforma", value: "Web/App" },
+    { label: "Herramientas", value: "Figma, figma Jam, Suite de google" },
   ],
   problematica: {
     title: "Problemática y contexto",
