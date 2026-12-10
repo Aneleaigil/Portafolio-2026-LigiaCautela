@@ -143,7 +143,6 @@ export default function SelloProject() {
         <div className={styles.journeyGrid}>
           {caso.journeys.items.map((item, i) => (
             <div key={item.title} className={styles.journeyItem}>
-              <span className={styles.journeyTitle}>{item.title}</span>
               <ZoomImage src={journeyImages[i]} alt={item.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 33vw" />
             </div>
           ))}
