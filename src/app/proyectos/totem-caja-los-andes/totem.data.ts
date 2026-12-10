@@ -2,9 +2,12 @@ export const caso = {
   volver: "Volver a Productos digitales",
   titleLines: ["Rediseño del tótem de autoservicio", "ubicado en sucursales"],
   meta: [
-    { label: "Consultora", value: "2BRAINS" },
-    { label: "Cliente", value: "Caja los Andes" },
-    { label: "Año", value: "2022 - 2023" },
+    { label: "Empresa", value: "2BRAINS" },
+    { label: "Cliente", value: "Caja Los Andes" },
+    { label: "Año", value: "2022-2023" },
+    { label: "Mi rol", value: "Diseñador UX/UI" },
+    { label: "Plataforma", value: "Totem" },
+    { label: "Herramientas", value: "Figma, Miro, Maze, Monday" },
   ],
   contexto: {
     title: "Contexto y problemática",

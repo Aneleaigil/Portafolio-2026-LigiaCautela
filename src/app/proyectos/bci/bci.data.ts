@@ -13,11 +13,12 @@ export const caso = {
   description:
     "Canje de cashback de Bci por beneficios: la duda era cuál beneficio era más atractivo para los usuarios. Como hipótesis teníamos las millas de American Airlines y luego la maleta adicional gratis, entre otras alianzas que Bci podía activar.",
   meta: [
-    { label: "Cliente", value: "Banco Bci" },
-    { label: "Mi rol", value: "Diseñador UX" },
-    { label: "Periodo", value: "Diseñador UX" },
-    { label: "Plataforma", value: "Web / App" },
-    { label: "Herramientas", value: "Figma - Gemini - Google Analytics" },
+    { label: "Empresa", value: "BCI" },
+    { label: "Cliente", value: "Hub de Beneficios" },
+    { label: "Año", value: "2025" },
+    { label: "Mi rol", value: "Diseñador UX/UI" },
+    { label: "Plataforma", value: "App/web" },
+    { label: "Herramientas", value: "Figma, Google analytics, Lyssna, Gemini IA, Google Sites, Jira, Confluence" },
   ],
   contexto: {
     title: "Contexto y Problemática",

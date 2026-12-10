@@ -13,7 +13,7 @@ export const caso = {
     { label: "Año", value: "2022" },
     { label: "Mi rol", value: "Diseñador UX/UI" },
     { label: "Plataforma", value: "Web" },
-    { label: "Herramientas", value: "Figma, Miro, ClickUp, Teams" },
+    { label: "Herramientas", value: "Figma, Miro, clickup, teams" },
   ],
   pasos: {
     contexto: {

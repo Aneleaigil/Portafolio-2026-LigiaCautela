@@ -37,7 +37,7 @@ export default function SelloProject() {
 
       <dl className={styles.meta}>
         {orderMeta(caso.meta).map((item) => (
-          <div key={item.label} className={`${styles.metaItem} ${item.wide ? styles.metaWide : ""}`}>
+          <div key={item.label} className={styles.metaItem}>
             <dt className={styles.metaLabel}>{item.label}</dt>
             <dd className={styles.metaValue}>{item.value}</dd>
           </div>

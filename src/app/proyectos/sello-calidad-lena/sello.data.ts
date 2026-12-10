@@ -12,11 +12,12 @@ export const caso = {
   description:
     "Calidad de la Leña es un programa del Estado que certifica, mediante un sello oficial, a pequeños comerciantes de leña desde O'Higgins hasta Aysén que cumplen con los estándares de secado. Rediseñé su plataforma para unir en un solo lugar la postulación, la evaluación en terreno y las métricas de gestión.",
   meta: [
-    { label: "Cliente", value: "Agencia de Sostenibilidad Energética", wide: true },
-    { label: "Mi rol", value: "Diseñadora UX/UI" },
-    { label: "Periodo", value: "2024 – 2025" },
-    { label: "Plataforma", value: "Web" },
-    { label: "Herramientas", value: "Por confirmar" },
+    { label: "Empresa", value: "Consultora Sentic" },
+    { label: "Cliente", value: "Agencia de sostenibilidad energetica" },
+    { label: "Año", value: "2025-2026" },
+    { label: "Mi rol", value: "Product designer" },
+    { label: "Plataforma", value: "Web responsive" },
+    { label: "Herramientas", value: "Figma, figma Jam, Maze, suite de google" },
   ],
   contexto: {
     title: "Contexto y Problemática",
