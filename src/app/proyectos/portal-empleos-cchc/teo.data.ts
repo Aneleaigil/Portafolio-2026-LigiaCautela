@@ -2,7 +2,7 @@ export const caso = {
   title: "Diseño del nuevo portal trabajos en Obras.cl",
   meta: [
     { label: "Empresa", value: "2BRAINS" },
-    { label: "Cliente", value: "cchc" },
+    { label: "Cliente", value: "CCHC" },
     { label: "Año", value: "2023-2024" },
     { label: "Mi rol", value: "Product designer" },
     { label: "Plataforma", value: "Web/App" },
