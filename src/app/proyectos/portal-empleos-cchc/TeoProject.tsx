@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import hero from "@/assets/images/teo/hero.png";
 import sitemap from "@/assets/images/teo/sitemap.png";
 import empresaAsIs from "@/assets/images/teo/empresa-as-is.png";
@@ -94,11 +95,11 @@ export default function TeoProject() {
           <div className={styles.twoCols}>
             <div className={styles.stack}>
               <span className={styles.label}>AS IS</span>
-              <Image src={empresaAsIs} alt="Flujo As Is del registro de empresa" className={styles.bordered} sizes="(max-width: 900px) 100vw, 600px" />
+              <ZoomImage src={empresaAsIs} alt="Flujo As Is del registro de empresa" className={styles.bordered} sizes="(max-width: 900px) 100vw, 600px" zoomWidth="100%" />
             </div>
             <div className={styles.stack}>
               <span className={styles.label}>TO BE</span>
-              <Image src={empresaToBe} alt="Flujo To Be del registro de empresa" className={styles.bordered} sizes="(max-width: 900px) 100vw, 600px" />
+              <ZoomImage src={empresaToBe} alt="Flujo To Be del registro de empresa" className={styles.bordered} sizes="(max-width: 900px) 100vw, 600px" zoomWidth="100%" />
             </div>
           </div>
         </div>
