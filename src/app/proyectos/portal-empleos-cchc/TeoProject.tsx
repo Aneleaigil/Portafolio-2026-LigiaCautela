@@ -8,6 +8,7 @@ import bnePlataforma from "@/assets/images/teo/bne-plataforma.png";
 import { caso } from "./teo.data";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import styles from "./TeoProject.module.css";
+import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
 export default function TeoProject() {
   return (
@@ -17,7 +18,7 @@ export default function TeoProject() {
       </header>
 
       <dl className={styles.meta}>
-        {caso.meta.map((item) => (
+        {orderMeta(caso.meta).map((item) => (
           <div key={item.label} className={styles.metaItem}>
             <dt className={styles.metaLabel}>{item.label}</dt>
             <dd className={styles.metaValue}>{item.value}</dd>

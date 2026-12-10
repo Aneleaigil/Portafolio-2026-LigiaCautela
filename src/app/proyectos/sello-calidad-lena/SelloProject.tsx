@@ -9,6 +9,7 @@ import journeyEvaluador from "@/assets/images/sello/journey-evaluador.png";
 import { caso } from "./sello.data";
 import styles from "./SelloProject.module.css";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
+import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
 const journeyImages = [journeyPostulante, journeyAnalista, journeyEvaluador];
 
@@ -35,7 +36,7 @@ export default function SelloProject() {
       </header>
 
       <dl className={styles.meta}>
-        {caso.meta.map((item) => (
+        {orderMeta(caso.meta).map((item) => (
           <div key={item.label} className={`${styles.metaItem} ${item.wide ? styles.metaWide : ""}`}>
             <dt className={styles.metaLabel}>{item.label}</dt>
             <dd className={styles.metaValue}>{item.value}</dd>

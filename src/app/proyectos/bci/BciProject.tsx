@@ -6,6 +6,7 @@ import canjeParcialImagen from "@/assets/images/bci/canje-parcial.png";
 import { caso } from "./bci.data";
 import styles from "./BciProject.module.css";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
+import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
 type ResultItem = { valor: string; texto: string; destacado?: boolean };
 
@@ -31,7 +32,7 @@ export default function BciProject() {
 
       <div className={styles.metaBlock}>
         <dl className={styles.meta}>
-          {caso.meta.map((item) => (
+          {orderMeta(caso.meta).map((item) => (
             <div key={item.label} className={styles.metaItem}>
               <dt className={styles.metaLabel}>{item.label}</dt>
               <dd className={styles.metaValue}>{item.value}</dd>

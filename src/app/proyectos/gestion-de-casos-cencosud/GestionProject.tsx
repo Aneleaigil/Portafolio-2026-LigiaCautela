@@ -15,6 +15,7 @@ import prototipo3 from "@/assets/images/gestion-casos/prototipo-3.png";
 import ilustracionEntrevista from "@/assets/images/gestion-casos/ilustracion-entrevista.png";
 import { caso } from "./gestion.data";
 import styles from "./GestionProject.module.css";
+import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
 const imagenes: Record<string, StaticImageData> = { hero, cifras, viajeAntiguo, nuevoFlujo, arquitectura };
 
@@ -67,7 +68,7 @@ export default function GestionProject() {
       </header>
 
       <dl className={styles.meta}>
-        {caso.meta.map((item) => (
+        {orderMeta(caso.meta).map((item) => (
           <div key={item.label} className={styles.metaItem}>
             <dt className={styles.metaLabel}>{item.label}</dt>
             <dd className={styles.metaValue}>{item.value}</dd>

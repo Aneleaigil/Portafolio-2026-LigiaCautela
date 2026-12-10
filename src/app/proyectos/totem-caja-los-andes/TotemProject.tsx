@@ -12,6 +12,7 @@ import fotoJuliana from "@/assets/images/totem/foto-juliana.png";
 import { caso } from "./totem.data";
 import styles from "./TotemProject.module.css";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
+import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
 const investigacionImages: Record<string, StaticImageData> = {
   opiniones,
@@ -58,7 +59,7 @@ export default function TotemProject() {
       </header>
 
       <dl className={styles.meta}>
-        {caso.meta.map((item) => (
+        {orderMeta(caso.meta).map((item) => (
           <div key={item.label} className={styles.metaItem}>
             <dt className={styles.metaLabel}>{item.label}</dt>
             <dd className={styles.metaValue}>{item.value}</dd>
