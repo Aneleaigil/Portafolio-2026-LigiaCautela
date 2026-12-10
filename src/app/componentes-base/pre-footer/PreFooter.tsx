@@ -4,6 +4,7 @@ import styles from "./PreFooter.module.css";
 const links = [
   { label: "Ir al inicio", href: "/" },
   { label: "Ir a Sello de la Leña", href: "/proyectos/sello-calidad-lena" },
+  { label: "Ir a Trabajos en Obras", href: "/proyectos/portal-empleos-cchc" },
   { label: "Ir a tótem", href: "/proyectos/totem-caja-los-andes" },
   { label: "Ir a Proyecto Bci", href: "/proyectos/bci" },
   { label: "Ir a mis casos", href: "/proyectos/gestion-de-casos-cencosud" },
