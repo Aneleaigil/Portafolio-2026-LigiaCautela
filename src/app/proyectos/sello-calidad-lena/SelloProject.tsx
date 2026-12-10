@@ -1,17 +1,18 @@
 import Image from "next/image";
+import ZoomImage from "../../componentes-base/zoom-image/ZoomImage";
 import Link from "next/link";
 import Icon from "../../componentes-base/icon/Icon";
 import perfilNotebook from "@/assets/images/sello/perfil-notebook.png";
 import procesoAnterior from "@/assets/images/sello/proceso-anterior.png";
-import journeyPostulante from "@/assets/images/sello/journey-postulante.png";
-import journeyAnalista from "@/assets/images/sello/journey-analista.png";
-import journeyEvaluador from "@/assets/images/sello/journey-evaluador.png";
+import viajePostulante from "@/assets/images/sello/viaje-postulante.png";
+import viajeAnalista from "@/assets/images/sello/viaje-analista.png";
+import viajeEvaluador from "@/assets/images/sello/viaje-evaluador.png";
 import { caso } from "./sello.data";
 import styles from "./SelloProject.module.css";
 import PreFooter from "../../componentes-base/pre-footer/PreFooter";
 import { orderMeta } from "../../componentes-base/case-meta/orderMeta";
 
-const journeyImages = [journeyPostulante, journeyAnalista, journeyEvaluador];
+const journeyImages = [viajePostulante, viajeAnalista, viajeEvaluador];
 
 export default function SelloProject() {
   return (
@@ -143,7 +144,7 @@ export default function SelloProject() {
           {caso.journeys.items.map((item, i) => (
             <div key={item.title} className={styles.journeyItem}>
               <span className={styles.journeyTitle}>{item.title}</span>
-              <Image src={journeyImages[i]} alt={item.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 33vw" />
+              <ZoomImage src={journeyImages[i]} alt={item.alt} className={styles.journeyImage} sizes="(max-width: 900px) 100vw, 33vw" />
             </div>
           ))}
         </div>
