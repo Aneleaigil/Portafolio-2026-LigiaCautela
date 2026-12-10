@@ -13,10 +13,12 @@ type ZoomImageProps = {
   /** Requeridos cuando src es una ruta de archivo (por ejemplo un SVG en public/) */
   width?: number;
   height?: number;
+  /** Ancho en px de la imagen ampliada; si se indica, el zoom se recorre con scroll */
+  zoomWidth?: number;
 };
 
 /** Imagen que se muestra en grande al hacer clic. Se cierra con clic fuera, botón o Escape. */
-export default function ZoomImage({ src, alt, className, sizes, width, height }: ZoomImageProps) {
+export default function ZoomImage({ src, alt, className, sizes, width, height, zoomWidth }: ZoomImageProps) {
   const fileProps = typeof src === "string" ? { width: width ?? 1, height: height ?? 1, unoptimized: true } : {};
   const [open, setOpen] = useState(false);
 
@@ -36,11 +38,25 @@ export default function ZoomImage({ src, alt, className, sizes, width, height }:
       </button>
 
       {open && (
-        <div className={styles.overlay} role="dialog" aria-modal="true" aria-label={alt} onClick={() => setOpen(false)}>
+        <div
+          className={`${styles.overlay} ${zoomWidth ? styles.overlayScroll : ""}`}
+          role="dialog"
+          aria-modal="true"
+          aria-label={alt}
+          onClick={() => setOpen(false)}
+        >
           <button type="button" className={styles.close} onClick={() => setOpen(false)} aria-label="Cerrar">
             <Icon name="close" size={24} />
           </button>
-          <Image src={src} alt={alt} className={styles.zoomed} sizes="100vw" onClick={(e) => e.stopPropagation()} {...fileProps} />
+          <Image
+            src={src}
+            alt={alt}
+            className={zoomWidth ? styles.zoomedGrande : styles.zoomed}
+            style={zoomWidth ? { width: `${zoomWidth}px` } : undefined}
+            sizes="100vw"
+            onClick={(e) => e.stopPropagation()}
+            {...fileProps}
+          />
         </div>
       )}
     </>
